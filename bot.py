@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Walrus Perps Second — fresh predicted.gg perpetuals desk.
+"""Walrus Perps Second — fresh predicted.gg perpetuals desk (revised).
 
 Built for make.fun bounty predicted-perps-week-01 (fee $0, $100/25,
 deadline 2027-01-02T23:48Z, Force_Last).  This is a replacement desk:
